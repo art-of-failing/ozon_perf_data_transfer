@@ -37,8 +37,10 @@ class Logger:
   def __init__(self,path):
     if hasattr(self, 'logger'):
       return
+    
+    dirname = os.path.dirname(__file__)
 
-    self.path = path
+    self.path = os.path.join(dirname,path)
 
     #Создаем попку, если ее еще нет
     os.makedirs(self.path, exist_ok=True)

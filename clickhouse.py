@@ -12,6 +12,8 @@ CH_PASSWORD = os.getenv('ch_password')
 CH_HOST = os.getenv('ch_host')
 CH_DB = os.getenv('ch_db')
 
+dirname = os.path.dirname(__file__)
+
 
 class ClickHouse:
   #Не даем создать новый объект
@@ -30,7 +32,7 @@ class ClickHouse:
       database=db,
       secure=True,
       verify=True,
-      ca_certs='RootCA.crt',
+      ca_certs=os.path.join(dirname,'RootCA.crt'),
       settings={'use_numpy': True})
 
     try:
