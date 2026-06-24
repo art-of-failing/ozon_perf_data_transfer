@@ -14,7 +14,7 @@ class YndexDirect:
         self.token = token
 
     def get_data(self,date1,date2):
-        report_name = f'{self.login} {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}'
+        report_name = f"{self.login} {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
 
         url = 'https://api.direct.yandex.com/json/v5/reports'
 
